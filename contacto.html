@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hablemos · AL VIENTO | Ximena Salazar</title>
+  <meta name="description" content="Escríbele a Ximena Salazar sobre tu proyecto de producción, arte o marca. Con base en La Paz, Baja California Sur, para México y colaboraciones internacionales.">
+  <link rel="icon" type="image/png" href="assets/img/logo-stacked.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <!-- CSS específico de la página: solo clases con prefijo .pg- -->
+  <style id="page-css">
+.pg-contact-hero .wind {
+  margin: clamp(1.8rem, 4vw, 2.6rem) 0 clamp(1.4rem, 3vw, 2rem);
+  color: var(--clay);
+  max-width: 100%;
+  height: auto;
+}
+.pg-contact-meta .meta { margin: 0 0 0.5rem; }
+.pg-contact-meta .meta:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="AL VIENTO, inicio">
+        <img src="assets/img/logo-wide.png" alt="AL VIENTO" width="140" height="64">
+      </a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="yo.html">Yo</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="redes.html">Redes</a></li>
+          <li class="nav-cta-li"><a class="btn btn--solid nav-cta" href="contacto.html">Hablemos</a></li>
+        </ul>
+      </nav>
+      <button class="nav-burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+<section class="sect sect--flush pg-contact-hero">
+  <div class="wrap">
+    <div class="cols cols-4-8">
+      <div>
+        <span class="label eyebrow rv">Contacto</span>
+        <h1 class="rv" style="--d:.06s">Hablemos de tu <span class="it">proyecto</span></h1>
+        <p class="lede rv" style="--d:.12s">Cuéntame qué estás construyendo, en qué etapa se encuentra y cómo imaginas la colaboración.</p>
+        <svg class="wind rv" style="--d:.2s" viewBox="0 0 320 60" width="320" height="60" aria-hidden="true">
+          <path d="M4 44 C 90 44, 140 12, 210 16 C 260 19, 268 38, 246 42 C 230 45, 224 30, 244 24 C 270 16, 302 22, 316 30"/>
+          <path d="M4 56 C 70 56, 120 40, 180 42 C 220 43, 250 50, 288 46"/>
+        </svg>
+        <div class="pg-contact-meta rv" style="--d:.26s">
+          <p class="meta">Con base en La Paz, Baja California Sur. Disponible para proyectos en México y colaboraciones internacionales.</p>
+          <p class="meta">Correo <span class="sep-dot">·</span> por confirmar</p>
+          <p class="meta">WhatsApp <span class="sep-dot">·</span> por confirmar</p>
+        </div>
+      </div>
+
+      <div class="rv" style="--d:.18s">
+        <form data-demo class="form-grid" novalidate>
+          <div class="field">
+            <label class="label" for="f-nombre">Nombre</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label class="label" for="f-empresa">Empresa o proyecto</label>
+            <input id="f-empresa" name="empresa" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label class="label" for="f-correo">Correo</label>
+            <input id="f-correo" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label class="label" for="f-telefono">Teléfono</label>
+            <input id="f-telefono" name="telefono" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label class="label" for="f-ciudad">Ciudad</label>
+            <input id="f-ciudad" name="ciudad" type="text" autocomplete="address-level2">
+          </div>
+          <div class="field">
+            <label class="label" for="f-servicio">Tipo de servicio</label>
+            <select id="f-servicio" name="servicio">
+              <option value="" selected disabled>Selecciona una opción</option>
+              <option>Producción audiovisual</option>
+              <option>Arte y decoración</option>
+              <option>Construcción y maquetas</option>
+              <option>Vestuario</option>
+              <option>Estrategia de marca</option>
+              <option>Marketing y contenido</option>
+              <option>Dirección creativa integral</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="label" for="f-fecha">Fecha estimada</label>
+            <input id="f-fecha" name="fecha_estimada" type="month">
+          </div>
+          <div class="field">
+            <label class="label" for="f-presupuesto">Presupuesto aproximado</label>
+            <input id="f-presupuesto" name="presupuesto" type="text">
+          </div>
+          <div class="field span-2">
+            <label class="label" for="f-descripcion">Descripción del proyecto</label>
+            <textarea id="f-descripcion" name="descripcion" required></textarea>
+          </div>
+          <div class="field">
+            <label class="label" for="f-conociste">Cómo conociste AL VIENTO</label>
+            <input id="f-conociste" name="conociste" type="text">
+          </div>
+          <div class="span-2 cta-row">
+            <button class="btn btn--solid" type="submit">Enviar mi proyecto <span class="arr">→</span></button>
+          </div>
+          <p class="form-note span-2" role="status">Gracias. Tu mensaje quedó registrado; en la versión final llegará al correo de AL VIENTO.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect sect--tight">
+  <div class="wrap">
+    <p class="pull rv">Toda colaboración empieza con una buena conversación.</p>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-word" aria-hidden="true">AL&nbsp;VIENTO</p>
+      <div class="footer-grid">
+        <div>
+          <p class="footer-tag">Producción · Arte · Estrategia. Proyectos con identidad desde La Paz, Baja California Sur.</p>
+        </div>
+        <div>
+          <span class="label">Mapa</span>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="yo.html">Yo</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">Conversemos</span>
+          <ul>
+            <li><a href="redes.html">Redes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">Sigue el viento</span>
+          <ul>
+            <li><a href="#" rel="noopener">Instagram</a></li>
+            <li><a href="#" rel="noopener">LinkedIn</a></li>
+            <li><a href="contacto.html">Correo</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© <span data-year>2026</span> AL VIENTO. Todos los derechos reservados.</span>
+        <a href="#">Aviso de privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="#" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
